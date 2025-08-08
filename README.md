@@ -1,3 +1,9 @@
+*Note:* this is a fork of the
+[original ormolu repository](https://github.com/tweag/ormolu/).
+We use it to build version 0.8.0.0 with stackage lts-24, see
+branch `v0.8.0.0`. The original ormolu code does not build
+with stackage lts-24.
+
 # Ormolu
 
 [![License BSD3](https://img.shields.io/badge/license-BSD3-brightgreen.svg)](http://opensource.org/licenses/BSD-3-Clause)
